@@ -1,0 +1,11 @@
+.active-item {
+  color: red;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.pending-item {
+  color:green;
+  text-decoration: none;
+  text-align: center;
+}
